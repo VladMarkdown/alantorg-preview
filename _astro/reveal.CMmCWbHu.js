@@ -1,0 +1,1 @@
+if(document.documentElement.classList.contains(`rvon`)){let e=new IntersectionObserver(t=>t.forEach(t=>{t.isIntersecting&&(t.target.classList.add(`is-run`),e.unobserve(t.target))}),{rootMargin:`0px 0px -12% 0px`});document.querySelectorAll(`[data-pp], [data-draw]`).forEach(t=>e.observe(t))}
